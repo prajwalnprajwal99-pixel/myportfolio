@@ -1,0 +1,376 @@
+1.string manipulaction  using function 
+string -[string is a text data]
+
+let name="prajwal"
+
+string manipulaction -changing or working with a string using built-in functions 
+string function example 
+
+1.length 
+2.touppercase
+3.tolowercase
+
+function mann(str) {
+    console.log(str.toUpperCase());
+    console.log(str.toLowerCase());
+    console.log(str.length);
+}
+
+mann("Hello");
+
+2.store different object 
+an object stores data in key-value pairs
+
+ex1.let student = {
+    name: "Ravi",
+    age: 20,
+    branch: "CSE"
+};
+
+console.log(student.name);
+
+
+ex2.let car = new Object();
+car.brand = "ferari";
+car.color = "Red";
+
+console.log(car.brand);
+
+ex3.function Person(name, age) {
+    this.name = name;
+    this.age = age;
+}
+
+let p1 = new Person("prajwal", 25);
+console.log(p1.name);
+
+
+3.scenarious on object constructor function 
+constructor function-a blue print to create multiple object with same structure 
+
+ex 1: Student
+function Student(name, roll) {
+    this.name = name;
+    this.roll = roll;
+}
+
+let s1 = new Student("Amit", 1);
+let s2 = new Student("Neha", 2);
+
+
+ex 2: Bank Account
+function Account(name, balance) {
+    this.name = name;
+    this.balance = balance;
+
+    this.deposit = function(amount) {
+        this.balance += amount;
+    }
+}
+
+let acc1 = new Account("Ravi", 1000);
+acc1.deposit(500);
+
+
+ex 3: Mobile Phone
+function Mobile(brand, price) {
+    this.brand = brand;
+    this.price = price;
+}
+
+let m1 = new Mobile("Samsung", 15000);
+let m2 = new Mobile("Apple", 70000);
+
+
+4) Create Array using all 3 loops (directly & using functions)
+What is an Array
+Stores multiple values in one variable.
+
+examples
+let numbers = [];
+A) Using FOR loop
+let arr = [];
+for (let i = 1; i <= 5; i++) {
+    arr.push(i);
+}
+console.log(arr);
+
+B) Using WHILE loop 
+
+let arr = [];
+let i = 1;
+while (i <= 5) {
+    arr.push(i * 2);
+    i++;
+}
+console.log(arr);
+
+C) Using DO-WHILE loop
+
+let arr = [];
+let i = 1;
+do {
+    arr.push(i);
+    i++;
+} while (i <= 3);
+
+console.log(arr);
+
+
+20-1-2026
+
+
+) for…in and for…of (7 Programs – sample ones)
+Definition
+for…in → used to loop through indexes/keys
+for…of → used to loop through values
+Program 1: for…in
+Copy code
+Js
+let obj = {a:10, b:20, c:30};
+for (let key in obj) {
+  console.log(key, obj[key]);
+}
+Program 2: for…of
+Copy code
+Js
+let arr = [1,2,3];
+for (let value of arr) {
+  console.log(value);
+}
+
+
+
+2) map(), forEach(), filter(), sort(), reduce()
+map()
+Definition: Creates a new array by modifying each element.
+Copy code
+Js
+let nums = [1,2,3];
+let sq = nums.map(n => n*n);
+console.log(sq);
+forEach()
+Definition: Runs a function on each array element.
+Copy code
+Js
+nums.forEach(n => console.log(n));
+filter()
+Definition: Filters elements based on condition.
+Copy code
+Js
+let even = nums.filter(n => n%2==0);
+console.log(even);
+sort()
+Definition: Sorts array.
+Copy code
+Js
+let a = [3,1,2];
+a.sort();
+console.log(a);
+reduce()
+Definition: Reduces array to single value.
+Copy code
+Js
+let sum = nums.reduce((t,n)=>t+n,0);
+console.log(sum);
+
+
+3) DOM Manipulation
+Definition
+DOM allows JavaScript to change HTML elements.
+Example
+Copy code
+Html
+<p id="demo">Hello</p>
+<script>
+document.getElementById("demo").innerHTML = "Hi";
+</script>
+
+
+4) Event Key & addEventListener
+Definition
+Events are actions like click, keypress.
+Program
+Copy code
+Html
+<button id="btn">Click</button>
+<script>
+document.getElementById("btn")
+.addEventListener("click", function(){
+  alert("Button clicked");
+});
+</script>
+
+
+
+
+
+5) npm & npx
+npm
+Node Package Manager
+Used to install libraries
+npx
+Runs packages without installing globally
+Example:
+Copy code
+Bash
+npm install react
+npx create-react-app myapp
+
+
+6) CDN
+Definition
+CDN delivers files faster from nearest server.
+Example:
+Copy code
+Html
+<script src="https://cdn.jsdelivr.net/npm/bootstrap"></script>
+
+
+7) HTTP & HTTPS
+HTTP
+Not secure
+HTTPS
+Secure (encrypted)
+
+
+8) Web Architecture
+Definition
+Client → Server → Database
+
+9) DNS
+Definition
+Converts website name into IP address.
+Example: google.com → 142.250.64.78
+
+
+10) Web Hosting
+Definition
+Stores website files on server.
+
+11) Portfolio
+Definition
+Personal website showing skills & projects.
+
+12) Behind the Scene – How Web Works
+User enters URL
+DNS finds IP
+Server sends response
+Browser shows page
+
+13) Smallest File Execute in JS
+Copy code
+Js
+console.log("Hello World");
+
+14) Operators (All Types)
+Copy code
+Js
+let a=10,b=5;
+console.log(a+b);   // Arithmetic
+console.log(a>b);   // Comparison
+console.log(a&&b);  // Logical
+
+
+15) if, if-else, nested if, switch
+if
+Copy code
+Js
+if(a>5){ console.log("Big"); }
+if-else
+Copy code
+Js
+if(a>10) console.log("Yes");
+else console.log("No");
+switch
+Copy code
+Js
+let day=1;
+switch(day){
+  case 1: console.log("Monday"); break;
+}
+
+
+16) Loops (for, while, do-while)
+Copy code
+Js
+for(let i=1;i<=5;i++) console.log(i);
+
+let i=1;
+while(i<=3){ console.log(i); i++; }
+
+do{
+  console.log("Run once");
+}while(false);
+
+
+17) Math Object
+Copy code
+Js
+console.log(Math.sqrt(16));
+console.log(Math.max(2,5));
+
+18) Function Execution
+Copy code
+Js
+function add(a,b){
+  return a+b;
+}
+console.log(add(2,3));
+
+
+19) Constructor Function & Object Type
+Copy code
+Js
+function Student(name){
+  this.name=name;
+}
+let s1 = new Student("Ram");
+console.log(s1.name);
+
+
+20) Create, Fill & Traverse Array
+Copy code
+Js
+let arr = [10,20,30];
+
+for(let i=0;i<arr.length;i++){
+  console.log(arr[i]);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
